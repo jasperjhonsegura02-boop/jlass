@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<header><b>KAON NA SA KARAN AN NI VELASCO MANAMIT GID ANG BALIGYA DI KA GID MAGSISI</b></header>
+
+<body style="text-align: center; margin-top: 10px; margin-bottom: 10px;">
+    <input type="text" placeholder="select menu: foods, drinks, dessert" id="txt_menu">
+    <button onclick="identify()">ORDER NOW</button>
+    <h2 id="text1"></h2>
+    <h2 id="text2"></h2>
+    <h2 id="text3"></h2>
+    <script>
+        function identify() {
+            let menu = document.getElementById("txt_menu").value;
+            switch (menu) {
+                case "foods":
+                    document.getElementById("text1").innerText = "ADOBONG MANOK";
+                    document.getElementById("text2").innerText = "PAKSIW NA BABOY";
+                    document.getElementById("text3").innerText = "PRITONG ISDA";
+                    break;
+                case "drinks":
+                    document.getElementById("text1").innerText = "COKE";
+                    document.getElementById("text2").innerText = "ROYAL";
+                    document.getElementById("text3").innerText = "SPRITE";
+                    break;
+                case "dessert":
+                    document.getElementById("text1").innerText = "CAKE";
+                    document.getElementById("text2").innerText = "CHOCOLATE";
+                    document.getElementById("text3").innerText = "HALO HALO";
+                    break;
+            }
+        }
+    </script>
+</body>
+
+</html>
